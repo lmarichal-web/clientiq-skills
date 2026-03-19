@@ -84,6 +84,11 @@ CSV_CONFIG = {
         "file": "n8n-recipes.csv",
         "search_cols": ["Recipe Name", "Category", "Trigger", "Nodes", "Stack", "Keywords", "Description", "Use Case", "Best For"],
         "output_cols": ["Recipe Name", "Category", "Trigger", "Nodes", "Stack", "Complexity", "Keywords", "Description", "Use Case", "Node Config", "Error Handling", "Gotchas", "Variables", "Estimated Build Time", "Best For", "Pairs With"]
+    },
+    "supabase": {
+        "file": "supabase-patterns.csv",
+        "search_cols": ["Pattern Name", "Category", "Context", "Stack", "Keywords", "Description", "Best For"],
+        "output_cols": ["Pattern Name", "Category", "Context", "Stack", "Complexity", "Keywords", "Description", "SQL Code", "TypeScript Code", "Edge Function Code", "RLS Policy", "Gotchas", "Variables", "Best For", "Pairs With"]
     }
 }
 

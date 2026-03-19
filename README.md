@@ -1,11 +1,6 @@
 # ClientIQ Design & Automation Skills
 
-Base de datos con 3,000+ patterns searchables para diseño UI/UX y automatización.
-
-## Qué hay adentro
-
-- `data/` — 17 archivos CSV con todos los patterns
-- `scripts/` — search engine BM25 (Python 3, sin dependencias)
+3,000+ patterns searchables para diseño UI/UX, automatización, y backend.
 
 ## Cómo se usa
 
@@ -14,7 +9,7 @@ cd scripts
 python3 search.py "<query>" --domain <domain> -n 3
 ```
 
-## Domains disponibles (14)
+## 15 Domains
 
 | Domain | Patterns | Qué busca |
 |--------|----------|-----------|
@@ -29,6 +24,7 @@ python3 search.py "<query>" --domain <domain> -n 3
 | icons | 105 | Icon recommendations |
 | react | 45 | React performance patterns |
 | web | 30 | Web app interface guidelines |
-| **motion** | **100** | **Animation patterns (Framer Motion + CSS + Tailwind)** |
-| **microcopy** | **70** | **UX writing patterns (español incluido)** |
-| **n8n** | **28** | **n8n workflow recipes (Supabase + Resend + Claude + ElevenLabs)** |
+| **motion** | **100** | **Animation patterns (Framer Motion/CSS/Tailwind)** |
+| **microcopy** | **70** | **UX writing (español incluido)** |
+| **n8n** | **28** | **n8n workflow recipes** |
+| **supabase** | **23** | **Auth, RLS, Edge Functions, Storage, Realtime** |
