@@ -79,6 +79,11 @@ CSV_CONFIG = {
         "file": "microcopy-patterns.csv",
         "search_cols": ["Pattern Name", "Category", "Component", "Context", "Industry", "Keywords", "Good Example", "Best For"],
         "output_cols": ["Pattern Name", "Category", "Component", "Context", "Industry", "Tone", "Keywords", "Good Example", "Bad Example", "Why It Works", "Variables", "Character Limit", "Language Notes", "Best For", "Pairs With"]
+    },
+    "n8n": {
+        "file": "n8n-recipes.csv",
+        "search_cols": ["Recipe Name", "Category", "Trigger", "Nodes", "Stack", "Keywords", "Description", "Use Case", "Best For"],
+        "output_cols": ["Recipe Name", "Category", "Trigger", "Nodes", "Stack", "Complexity", "Keywords", "Description", "Use Case", "Node Config", "Error Handling", "Gotchas", "Variables", "Estimated Build Time", "Best For", "Pairs With"]
     }
 }
 
